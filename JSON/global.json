@@ -137353,6 +137353,12 @@
   },
   {
     "Country": "BD",
+    "IP": "141.229.110.0",
+    "PrefixLength": "23",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "BD",
     "IP": "144.48.84.0",
     "PrefixLength": "22",
     "Version": "ipv4"
@@ -146288,6 +146294,12 @@
   {
     "Country": "BD",
     "IP": "2001:df7:ed80::",
+    "PrefixLength": "48",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "BD",
+    "IP": "2001:df7:ef40::",
     "PrefixLength": "48",
     "Version": "ipv6"
   },
@@ -1026181,8 +1026193,20 @@
   },
   {
     "Country": "KE",
+    "IP": "102.200.8.0",
+    "PrefixLength": "22",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "KE",
     "IP": "102.200.14.0",
     "PrefixLength": "24",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "KE",
+    "IP": "102.200.132.0",
+    "PrefixLength": "22",
     "Version": "ipv4"
   },
   {
@@ -1028611,6 +1028635,12 @@
   },
   {
     "Country": "KE",
+    "IP": "2c0f:1da0::",
+    "PrefixLength": "32",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "KE",
     "IP": "2c0f:1e00::",
     "PrefixLength": "32",
     "Version": "ipv6"
@@ -1029038,6 +1029068,12 @@
   {
     "Country": "KE",
     "IP": "2c0f:5d20::",
+    "PrefixLength": "32",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "KE",
+    "IP": "2c0f:5da0::",
     "PrefixLength": "32",
     "Version": "ipv6"
   },
@@ -1112780,6 +1112816,12 @@
   {
     "Country": "NG",
     "IP": "102.176.244.0",
+    "PrefixLength": "22",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "NG",
+    "IP": "102.200.128.0",
     "PrefixLength": "22",
     "Version": "ipv4"
   },
