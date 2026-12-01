@@ -30625,12 +30625,6 @@
   },
   {
     "Country": "BD",
-    "IP": "2001:df4:f280::",
-    "PrefixLength": "48",
-    "Version": "ipv6"
-  },
-  {
-    "Country": "BD",
     "IP": "2001:df4:f400::",
     "PrefixLength": "48",
     "Version": "ipv6"
@@ -32761,6 +32755,12 @@
   },
   {
     "Country": "BD",
+    "IP": "2001:df7:f340::",
+    "PrefixLength": "48",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "BD",
     "IP": "2001:df7:f480::",
     "PrefixLength": "48",
     "Version": "ipv6"
@@ -34850,6 +34850,12 @@
   {
     "Country": "BD",
     "IP": "2402:7d20::",
+    "PrefixLength": "32",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "BD",
+    "IP": "2402:7d40::",
     "PrefixLength": "32",
     "Version": "ipv6"
   },
@@ -229579,6 +229585,12 @@
   },
   {
     "Country": "IN",
+    "IP": "2001:df7:f2c0::",
+    "PrefixLength": "48",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "IN",
     "IP": "2001:df7:f400::",
     "PrefixLength": "48",
     "Version": "ipv6"
@@ -296953,12 +296965,6 @@
   },
   {
     "Country": "PK",
-    "IP": "2402:4960::",
-    "PrefixLength": "32",
-    "Version": "ipv6"
-  },
-  {
-    "Country": "PK",
     "IP": "2402:4ea0::",
     "PrefixLength": "32",
     "Version": "ipv6"
@@ -333463,12 +333469,6 @@
   },
   {
     "Country": "SG",
-    "IP": "2402:7d40::",
-    "PrefixLength": "32",
-    "Version": "ipv6"
-  },
-  {
-    "Country": "SG",
     "IP": "2402:83e0::",
     "PrefixLength": "32",
     "Version": "ipv6"
@@ -357271,6 +357271,36 @@
   },
   {
     "Country": "US",
+    "IP": "2602:f23f::",
+    "PrefixLength": "40",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "US",
+    "IP": "2602:f240::",
+    "PrefixLength": "40",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "US",
+    "IP": "2602:f241::",
+    "PrefixLength": "40",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "US",
+    "IP": "2602:f242::",
+    "PrefixLength": "40",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "US",
+    "IP": "2602:f243::",
+    "PrefixLength": "40",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "US",
     "IP": "2602:f244::",
     "PrefixLength": "40",
     "Version": "ipv6"
@@ -378926,6 +378956,12 @@
   {
     "Country": "US",
     "IP": "2604:e080::",
+    "PrefixLength": "32",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "US",
+    "IP": "2604:e0c0::",
     "PrefixLength": "32",
     "Version": "ipv6"
   },
