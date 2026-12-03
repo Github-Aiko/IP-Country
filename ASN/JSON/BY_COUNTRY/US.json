@@ -173474,14 +173474,6 @@
   {
     "Registry": "ripencc",
     "Country": "US",
-    "ASN": "210836",
-    "Value": "1",
-    "Date": "20220224",
-    "Status": "allocated"
-  },
-  {
-    "Registry": "ripencc",
-    "Country": "US",
     "ASN": "210883",
     "Value": "1",
     "Date": "20210818",
@@ -174741,6 +174733,14 @@
     "ASN": "216475",
     "Value": "1",
     "Date": "20230814",
+    "Status": "allocated"
+  },
+  {
+    "Registry": "ripencc",
+    "Country": "US",
+    "ASN": "217908",
+    "Value": "1",
+    "Date": "20261202",
     "Status": "allocated"
   },
   {
@@ -241237,6 +241237,30 @@
     "ASN": "403305",
     "Value": "1",
     "Date": "20261202",
+    "Status": "assigned"
+  },
+  {
+    "Registry": "arin",
+    "Country": "US",
+    "ASN": "403306",
+    "Value": "1",
+    "Date": "20261203",
+    "Status": "assigned"
+  },
+  {
+    "Registry": "arin",
+    "Country": "US",
+    "ASN": "403308",
+    "Value": "1",
+    "Date": "20261203",
+    "Status": "assigned"
+  },
+  {
+    "Registry": "arin",
+    "Country": "US",
+    "ASN": "403309",
+    "Value": "1",
+    "Date": "20261203",
     "Status": "assigned"
   }
 ]
