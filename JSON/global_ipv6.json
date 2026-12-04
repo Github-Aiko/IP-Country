@@ -12367,6 +12367,12 @@
   },
   {
     "Country": "AT",
+    "IP": "2001:678:1438::",
+    "PrefixLength": "48",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "AT",
     "IP": "2001:67c:4c::",
     "PrefixLength": "48",
     "Version": "ipv6"
@@ -247165,12 +247171,6 @@
   },
   {
     "Country": "IT",
-    "IP": "2a11:7c0::",
-    "PrefixLength": "29",
-    "Version": "ipv6"
-  },
-  {
-    "Country": "IT",
     "IP": "2a11:f00::",
     "PrefixLength": "29",
     "Version": "ipv6"
@@ -247688,6 +247688,12 @@
   {
     "Country": "IT",
     "IP": "2a14:1140::",
+    "PrefixLength": "29",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "IT",
+    "IP": "2a14:21c0::",
     "PrefixLength": "29",
     "Version": "ipv6"
   },
@@ -256388,12 +256394,6 @@
   {
     "Country": "KZ",
     "IP": "2a06:940::",
-    "PrefixLength": "29",
-    "Version": "ipv6"
-  },
-  {
-    "Country": "KZ",
-    "IP": "2a06:1600::",
     "PrefixLength": "29",
     "Version": "ipv6"
   },
@@ -308413,6 +308413,12 @@
   },
   {
     "Country": "RU",
+    "IP": "2001:678:143c::",
+    "PrefixLength": "48",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "RU",
     "IP": "2001:67c:20::",
     "PrefixLength": "48",
     "Version": "ipv6"
@@ -314402,6 +314408,12 @@
   {
     "Country": "RU",
     "IP": "2a06:1300::",
+    "PrefixLength": "29",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "RU",
+    "IP": "2a06:1600::",
     "PrefixLength": "29",
     "Version": "ipv6"
   },
