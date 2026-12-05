@@ -93114,6 +93114,14 @@
   {
     "Registry": "arin",
     "Country": "US",
+    "ASN": "15143",
+    "Value": "1",
+    "Date": "20261203",
+    "Status": "assigned"
+  },
+  {
+    "Registry": "arin",
+    "Country": "US",
     "ASN": "15144",
     "Value": "1",
     "Date": "20000324",
@@ -100356,7 +100364,7 @@
     "Country": "US",
     "ASN": "16440",
     "Value": "15",
-    "Date": "20000501",
+    "Date": "20261204",
     "Status": "assigned"
   },
   {
@@ -357313,14 +357321,6 @@
   },
   {
     "Registry": "ripencc",
-    "Country": "RU",
-    "ASN": "56928",
-    "Value": "1",
-    "Date": "20180209",
-    "Status": "allocated"
-  },
-  {
-    "Registry": "ripencc",
     "Country": "GB",
     "ASN": "56929",
     "Value": "1",
@@ -405801,14 +405801,6 @@
   },
   {
     "Registry": "apnic",
-    "Country": "IN",
-    "ASN": "132005",
-    "Value": "1",
-    "Date": "20110819",
-    "Status": "allocated"
-  },
-  {
-    "Registry": "apnic",
     "Country": "GB",
     "ASN": "132006",
     "Value": "1",
@@ -446443,7 +446435,15 @@
     "Registry": "apnic",
     "Country": "ID",
     "ASN": "140383",
-    "Value": "100",
+    "Value": "85",
+    "Date": "20200327",
+    "Status": "allocated"
+  },
+  {
+    "Registry": "apnic",
+    "Country": "ID",
+    "ASN": "140469",
+    "Value": "14",
     "Date": "20200327",
     "Status": "allocated"
   },
@@ -454977,6 +454977,14 @@
   },
   {
     "Registry": "apnic",
+    "Country": "AU",
+    "ASN": "142598",
+    "Value": "1",
+    "Date": "20261204",
+    "Status": "allocated"
+  },
+  {
+    "Registry": "apnic",
     "Country": "TH",
     "ASN": "142599",
     "Value": "1",
@@ -459565,6 +459573,14 @@
     "ASN": "149844",
     "Value": "1",
     "Date": "20220525",
+    "Status": "allocated"
+  },
+  {
+    "Registry": "apnic",
+    "Country": "ID",
+    "ASN": "149845",
+    "Value": "1",
+    "Date": "20261204",
     "Status": "allocated"
   },
   {
@@ -481280,6 +481296,38 @@
     "Status": "allocated"
   },
   {
+    "Registry": "apnic",
+    "Country": "ID",
+    "ASN": "155163",
+    "Value": "2",
+    "Date": "20261204",
+    "Status": "allocated"
+  },
+  {
+    "Registry": "apnic",
+    "Country": "BD",
+    "ASN": "155165",
+    "Value": "1",
+    "Date": "20261204",
+    "Status": "allocated"
+  },
+  {
+    "Registry": "apnic",
+    "Country": "ID",
+    "ASN": "155166",
+    "Value": "1",
+    "Date": "20261204",
+    "Status": "allocated"
+  },
+  {
+    "Registry": "apnic",
+    "Country": "PK",
+    "ASN": "155167",
+    "Value": "1",
+    "Date": "20261204",
+    "Status": "allocated"
+  },
+  {
     "Registry": "ripencc",
     "Country": "DE",
     "ASN": "196608",
@@ -491105,7 +491153,7 @@
   },
   {
     "Registry": "ripencc",
-    "Country": "LB",
+    "Country": "CY",
     "ASN": "198065",
     "Value": "1",
     "Date": "20230620",
@@ -581265,7 +581313,7 @@
   },
   {
     "Registry": "ripencc",
-    "Country": "LB",
+    "Country": "CY",
     "ASN": "209969",
     "Value": "1",
     "Date": "20250423",
@@ -587763,14 +587811,6 @@
     "Registry": "ripencc",
     "Country": "TR",
     "ASN": "210835",
-    "Value": "1",
-    "Date": "20210826",
-    "Status": "allocated"
-  },
-  {
-    "Registry": "ripencc",
-    "Country": "IQ",
-    "ASN": "210837",
     "Value": "1",
     "Date": "20210826",
     "Status": "allocated"
@@ -601635,14 +601675,6 @@
     "Registry": "ripencc",
     "Country": "DE",
     "ASN": "212710",
-    "Value": "1",
-    "Date": "20200903",
-    "Status": "allocated"
-  },
-  {
-    "Registry": "ripencc",
-    "Country": "GB",
-    "ASN": "212711",
     "Value": "1",
     "Date": "20200903",
     "Status": "allocated"
@@ -627969,6 +628001,70 @@
   },
   {
     "Registry": "ripencc",
+    "Country": "CO",
+    "ASN": "217885",
+    "Value": "1",
+    "Date": "20261204",
+    "Status": "allocated"
+  },
+  {
+    "Registry": "ripencc",
+    "Country": "KZ",
+    "ASN": "217886",
+    "Value": "1",
+    "Date": "20261204",
+    "Status": "allocated"
+  },
+  {
+    "Registry": "ripencc",
+    "Country": "TR",
+    "ASN": "217887",
+    "Value": "1",
+    "Date": "20261204",
+    "Status": "allocated"
+  },
+  {
+    "Registry": "ripencc",
+    "Country": "GB",
+    "ASN": "217888",
+    "Value": "1",
+    "Date": "20261204",
+    "Status": "allocated"
+  },
+  {
+    "Registry": "ripencc",
+    "Country": "KR",
+    "ASN": "217889",
+    "Value": "1",
+    "Date": "20261204",
+    "Status": "allocated"
+  },
+  {
+    "Registry": "ripencc",
+    "Country": "RU",
+    "ASN": "217890",
+    "Value": "1",
+    "Date": "20261204",
+    "Status": "allocated"
+  },
+  {
+    "Registry": "ripencc",
+    "Country": "US",
+    "ASN": "217891",
+    "Value": "1",
+    "Date": "20261204",
+    "Status": "allocated"
+  },
+  {
+    "Registry": "ripencc",
+    "Country": "US",
+    "ASN": "217892",
+    "Value": "1",
+    "Date": "20261204",
+    "Status": "allocated"
+  },
+  {
+    "Registry": "ripencc",
     "Country": "AE",
     "ASN": "217893",
     "Value": "1",
@@ -628777,7 +628873,7 @@
   },
   {
     "Registry": "ripencc",
-    "Country": "MD",
+    "Country": "GB",
     "ASN": "217994",
     "Value": "1",
     "Date": "20261124",
@@ -705722,14 +705818,6 @@
   {
     "Registry": "lacnic",
     "Country": "BR",
-    "ASN": "271619",
-    "Value": "1",
-    "Date": "20210208",
-    "Status": "allocated"
-  },
-  {
-    "Registry": "lacnic",
-    "Country": "BR",
     "ASN": "271620",
     "Value": "1",
     "Date": "20210208",
@@ -731369,6 +731457,14 @@
   },
   {
     "Registry": "lacnic",
+    "Country": "CO",
+    "ASN": "275130",
+    "Value": "1",
+    "Date": "20261204",
+    "Status": "allocated"
+  },
+  {
+    "Registry": "lacnic",
     "Country": "BR",
     "ASN": "275293",
     "Value": "1",
@@ -731773,6 +731869,30 @@
     "ASN": "275343",
     "Value": "1",
     "Date": "20261203",
+    "Status": "allocated"
+  },
+  {
+    "Registry": "lacnic",
+    "Country": "BR",
+    "ASN": "275344",
+    "Value": "1",
+    "Date": "20261204",
+    "Status": "allocated"
+  },
+  {
+    "Registry": "lacnic",
+    "Country": "BR",
+    "ASN": "275345",
+    "Value": "1",
+    "Date": "20261204",
+    "Status": "allocated"
+  },
+  {
+    "Registry": "lacnic",
+    "Country": "BR",
+    "ASN": "275346",
+    "Value": "1",
+    "Date": "20261204",
     "Status": "allocated"
   },
   {
@@ -796842,6 +796962,14 @@
   {
     "Registry": "arin",
     "Country": "US",
+    "ASN": "401984",
+    "Value": "1",
+    "Date": "20261203",
+    "Status": "assigned"
+  },
+  {
+    "Registry": "arin",
+    "Country": "US",
     "ASN": "401985",
     "Value": "1",
     "Date": "20250917",
@@ -807185,8 +807313,24 @@
   },
   {
     "Registry": "arin",
+    "Country": "US",
+    "ASN": "403310",
+    "Value": "1",
+    "Date": "20261203",
+    "Status": "assigned"
+  },
+  {
+    "Registry": "arin",
     "Country": "CA",
     "ASN": "403311",
+    "Value": "1",
+    "Date": "20261203",
+    "Status": "assigned"
+  },
+  {
+    "Registry": "arin",
+    "Country": "US",
+    "ASN": "403312",
     "Value": "1",
     "Date": "20261203",
     "Status": "assigned"
