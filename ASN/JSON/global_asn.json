@@ -340953,6 +340953,14 @@
   },
   {
     "Registry": "arin",
+    "Country": "CA",
+    "ASN": "54320",
+    "Value": "1",
+    "Date": "20261204",
+    "Status": "assigned"
+  },
+  {
+    "Registry": "arin",
     "Country": "US",
     "ASN": "54321",
     "Value": "1",
@@ -458013,6 +458021,14 @@
     "ASN": "149433",
     "Value": "1",
     "Date": "20220111",
+    "Status": "allocated"
+  },
+  {
+    "Registry": "apnic",
+    "Country": "PK",
+    "ASN": "149434",
+    "Value": "1",
+    "Date": "20261205",
     "Status": "allocated"
   },
   {
@@ -807333,6 +807349,22 @@
     "ASN": "403312",
     "Value": "1",
     "Date": "20261203",
+    "Status": "assigned"
+  },
+  {
+    "Registry": "arin",
+    "Country": "US",
+    "ASN": "403313",
+    "Value": "1",
+    "Date": "20261204",
+    "Status": "assigned"
+  },
+  {
+    "Registry": "arin",
+    "Country": "US",
+    "ASN": "403314",
+    "Value": "1",
+    "Date": "20261204",
     "Status": "assigned"
   }
 ]
