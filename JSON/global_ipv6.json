@@ -32791,6 +32791,12 @@
   },
   {
     "Country": "BD",
+    "IP": "2001:df7:fa40::",
+    "PrefixLength": "48",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "BD",
     "IP": "2001:df7:fe80::",
     "PrefixLength": "48",
     "Version": "ipv6"
@@ -110948,12 +110954,6 @@
   {
     "Country": "CM",
     "IP": "2c0f:a20::",
-    "PrefixLength": "32",
-    "Version": "ipv6"
-  },
-  {
-    "Country": "CM",
-    "IP": "2c0f:3100::",
     "PrefixLength": "32",
     "Version": "ipv6"
   },
@@ -253346,6 +253346,12 @@
   {
     "Country": "KE",
     "IP": "2c0f:1e00::",
+    "PrefixLength": "32",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "KE",
+    "IP": "2c0f:1ea0::",
     "PrefixLength": "32",
     "Version": "ipv6"
   },
@@ -425720,12 +425726,6 @@
   {
     "Country": "ZA",
     "IP": "2c0f:5440::",
-    "PrefixLength": "32",
-    "Version": "ipv6"
-  },
-  {
-    "Country": "ZA",
-    "IP": "2c0f:5540::",
     "PrefixLength": "32",
     "Version": "ipv6"
   },
