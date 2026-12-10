@@ -311461,6 +311461,12 @@
   },
   {
     "Country": "CA",
+    "IP": "23.168.220.0",
+    "PrefixLength": "24",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "CA",
     "IP": "23.168.248.0",
     "PrefixLength": "24",
     "Version": "ipv4"
@@ -366446,6 +366452,12 @@
   {
     "Country": "CA",
     "IP": "2602:803:b000::",
+    "PrefixLength": "44",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "CA",
+    "IP": "2602:805:4000::",
     "PrefixLength": "44",
     "Version": "ipv6"
   },
@@ -1492249,6 +1492261,12 @@
   },
   {
     "Country": "US",
+    "IP": "23.168.236.0",
+    "PrefixLength": "24",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "US",
     "IP": "23.168.240.0",
     "PrefixLength": "24",
     "Version": "ipv4"
@@ -1611026,6 +1611044,12 @@
   {
     "Country": "US",
     "IP": "146.88.148.0",
+    "PrefixLength": "24",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "US",
+    "IP": "146.88.149.0",
     "PrefixLength": "24",
     "Version": "ipv4"
   },
@@ -1747328,12 +1747352,6 @@
   {
     "Country": "US",
     "IP": "198.73.30.0",
-    "PrefixLength": "24",
-    "Version": "ipv4"
-  },
-  {
-    "Country": "US",
-    "IP": "198.73.32.0",
     "PrefixLength": "24",
     "Version": "ipv4"
   },
@@ -1907065,6 +1907083,30 @@
   },
   {
     "Country": "US",
+    "IP": "2602:f227::",
+    "PrefixLength": "40",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "US",
+    "IP": "2602:f228::",
+    "PrefixLength": "40",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "US",
+    "IP": "2602:f229::",
+    "PrefixLength": "40",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "US",
+    "IP": "2602:f22a::",
+    "PrefixLength": "40",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "US",
     "IP": "2602:f22b::",
     "PrefixLength": "40",
     "Version": "ipv6"
@@ -1928924,6 +1928966,12 @@
   {
     "Country": "US",
     "IP": "2604:e5c0::",
+    "PrefixLength": "32",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "US",
+    "IP": "2604:e600::",
     "PrefixLength": "32",
     "Version": "ipv6"
   },
