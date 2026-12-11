@@ -2017,6 +2017,18 @@
   },
   {
     "Country": "US",
+    "IP": "2001:678:1464::",
+    "PrefixLength": "48",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "US",
+    "IP": "2001:678:1468::",
+    "PrefixLength": "48",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "US",
     "IP": "2001:67c:81c::",
     "PrefixLength": "48",
     "Version": "ipv6"
@@ -65054,12 +65066,6 @@
   {
     "Country": "US",
     "IP": "2a0f:f880::",
-    "PrefixLength": "29",
-    "Version": "ipv6"
-  },
-  {
-    "Country": "US",
-    "IP": "2a0f:fc80::",
     "PrefixLength": "29",
     "Version": "ipv6"
   },
