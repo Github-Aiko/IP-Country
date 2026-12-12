@@ -774283,8 +774283,20 @@
   },
   {
     "Country": "KE",
+    "IP": "102.200.12.0",
+    "PrefixLength": "24",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "KE",
     "IP": "102.200.14.0",
     "PrefixLength": "24",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "KE",
+    "IP": "102.200.112.0",
+    "PrefixLength": "22",
     "Version": "ipv4"
   },
   {
@@ -1079851,6 +1079863,24 @@
   },
   {
     "Country": "TH",
+    "IP": "23.166.156.0",
+    "PrefixLength": "24",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "TH",
+    "IP": "23.166.172.0",
+    "PrefixLength": "24",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "TH",
+    "IP": "23.167.116.0",
+    "PrefixLength": "24",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "TH",
     "IP": "23.168.28.0",
     "PrefixLength": "24",
     "Version": "ipv4"
@@ -1141825,12 +1141855,6 @@
   },
   {
     "Country": "US",
-    "IP": "23.166.156.0",
-    "PrefixLength": "24",
-    "Version": "ipv4"
-  },
-  {
-    "Country": "US",
     "IP": "23.166.160.0",
     "PrefixLength": "24",
     "Version": "ipv4"
@@ -1141838,12 +1141862,6 @@
   {
     "Country": "US",
     "IP": "23.166.168.0",
-    "PrefixLength": "24",
-    "Version": "ipv4"
-  },
-  {
-    "Country": "US",
-    "IP": "23.166.172.0",
     "PrefixLength": "24",
     "Version": "ipv4"
   },
@@ -1142042,12 +1142060,6 @@
   {
     "Country": "US",
     "IP": "23.167.104.0",
-    "PrefixLength": "24",
-    "Version": "ipv4"
-  },
-  {
-    "Country": "US",
-    "IP": "23.167.116.0",
     "PrefixLength": "24",
     "Version": "ipv4"
   },
@@ -1142402,6 +1142414,12 @@
   {
     "Country": "US",
     "IP": "23.168.241.0",
+    "PrefixLength": "24",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "US",
+    "IP": "23.168.252.0",
     "PrefixLength": "24",
     "Version": "ipv4"
   },
@@ -1567431,6 +1567449,12 @@
     "Country": "ZA",
     "IP": "102.182.0.0",
     "PrefixLength": "16",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "ZA",
+    "IP": "102.200.4.0",
+    "PrefixLength": "22",
     "Version": "ipv4"
   },
   {
