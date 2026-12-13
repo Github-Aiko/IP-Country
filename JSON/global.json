@@ -1104037,6 +1104037,12 @@
   },
   {
     "Country": "MX",
+    "IP": "2806:492::",
+    "PrefixLength": "32",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "MX",
     "IP": "2806:493::",
     "PrefixLength": "32",
     "Version": "ipv6"
@@ -1104055,7 +1104061,19 @@
   },
   {
     "Country": "MX",
+    "IP": "2806:496::",
+    "PrefixLength": "32",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "MX",
     "IP": "2806:497::",
+    "PrefixLength": "32",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "MX",
+    "IP": "2806:498::",
     "PrefixLength": "32",
     "Version": "ipv6"
   },
@@ -1396196,7 +1396214,25 @@
   {
     "Country": "SG",
     "IP": "120.176.0.0",
-    "PrefixLength": "13",
+    "PrefixLength": "15",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "SG",
+    "IP": "120.178.0.0",
+    "PrefixLength": "16",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "SG",
+    "IP": "120.179.0.0",
+    "PrefixLength": "16",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "SG",
+    "IP": "120.180.0.0",
+    "PrefixLength": "14",
     "Version": "ipv4"
   },
   {
