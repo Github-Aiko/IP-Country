@@ -583,7 +583,25 @@
   },
   {
     "Country": "ID",
+    "IP": "2001:df0:920::",
+    "PrefixLength": "48",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "ID",
+    "IP": "2001:df0:960::",
+    "PrefixLength": "48",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "ID",
     "IP": "2001:df0:980::",
+    "PrefixLength": "48",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "ID",
+    "IP": "2001:df0:9a0::",
     "PrefixLength": "48",
     "Version": "ipv6"
   },
@@ -602,6 +620,12 @@
   {
     "Country": "ID",
     "IP": "2001:df0:a80::",
+    "PrefixLength": "48",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "ID",
+    "IP": "2001:df0:aa0::",
     "PrefixLength": "48",
     "Version": "ipv6"
   },

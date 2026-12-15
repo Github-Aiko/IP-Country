@@ -4136,7 +4136,25 @@
   {
     "Country": "NL",
     "IP": "2a03:3a60::",
-    "PrefixLength": "29",
+    "PrefixLength": "32",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "NL",
+    "IP": "2a03:3a61::",
+    "PrefixLength": "32",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "NL",
+    "IP": "2a03:3a62::",
+    "PrefixLength": "31",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "NL",
+    "IP": "2a03:3a64::",
+    "PrefixLength": "30",
     "Version": "ipv6"
   },
   {
@@ -6062,12 +6080,6 @@
   {
     "Country": "NL",
     "IP": "2a07:a380::",
-    "PrefixLength": "29",
-    "Version": "ipv6"
-  },
-  {
-    "Country": "NL",
-    "IP": "2a07:a540::",
     "PrefixLength": "29",
     "Version": "ipv6"
   },
@@ -11509,12 +11521,6 @@
   },
   {
     "Country": "NL",
-    "IP": "2a14:900::",
-    "PrefixLength": "29",
-    "Version": "ipv6"
-  },
-  {
-    "Country": "NL",
     "IP": "2a14:12c0::",
     "PrefixLength": "32",
     "Version": "ipv6"
@@ -11617,7 +11623,19 @@
   },
   {
     "Country": "NL",
+    "IP": "2a14:3a80::",
+    "PrefixLength": "29",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "NL",
     "IP": "2a14:3ac0::",
+    "PrefixLength": "29",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "NL",
+    "IP": "2a14:3c80::",
     "PrefixLength": "29",
     "Version": "ipv6"
   },
