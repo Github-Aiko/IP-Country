@@ -197233,6 +197233,12 @@
   },
   {
     "Country": "BR",
+    "IP": "138.121.244.0",
+    "PrefixLength": "22",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "BR",
     "IP": "138.121.248.0",
     "PrefixLength": "22",
     "Version": "ipv4"
@@ -228626,7 +228632,19 @@
   {
     "Country": "BR",
     "IP": "186.198.112.0",
-    "PrefixLength": "20",
+    "PrefixLength": "21",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "BR",
+    "IP": "186.198.120.0",
+    "PrefixLength": "22",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "BR",
+    "IP": "186.198.124.0",
+    "PrefixLength": "22",
     "Version": "ipv4"
   },
   {
@@ -270265,6 +270283,12 @@
   },
   {
     "Country": "BR",
+    "IP": "2804:2620::",
+    "PrefixLength": "32",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "BR",
     "IP": "2804:2624::",
     "PrefixLength": "32",
     "Version": "ipv6"
@@ -308990,6 +309014,18 @@
   {
     "Country": "BR",
     "IP": "2804:9bb0::",
+    "PrefixLength": "32",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "BR",
+    "IP": "2804:9bb4::",
+    "PrefixLength": "32",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "BR",
+    "IP": "2804:9bb8::",
     "PrefixLength": "32",
     "Version": "ipv6"
   },
