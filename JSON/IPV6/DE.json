@@ -1777,6 +1777,12 @@
   },
   {
     "Country": "DE",
+    "IP": "2001:678:148c::",
+    "PrefixLength": "48",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "DE",
     "IP": "2001:67c:4::",
     "PrefixLength": "48",
     "Version": "ipv6"
@@ -9842,12 +9848,6 @@
   {
     "Country": "DE",
     "IP": "2a04:2200::",
-    "PrefixLength": "29",
-    "Version": "ipv6"
-  },
-  {
-    "Country": "DE",
-    "IP": "2a04:2900::",
     "PrefixLength": "29",
     "Version": "ipv6"
   },
