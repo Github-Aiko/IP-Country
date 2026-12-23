@@ -7357,6 +7357,12 @@
   },
   {
     "Country": "US",
+    "IP": "2602:f212::",
+    "PrefixLength": "36",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "US",
     "IP": "2602:f213::",
     "PrefixLength": "40",
     "Version": "ipv6"
@@ -16994,7 +17000,7 @@
   {
     "Country": "US",
     "IP": "2602:f9a6::",
-    "PrefixLength": "36",
+    "PrefixLength": "40",
     "Version": "ipv6"
   },
   {
@@ -51273,12 +51279,6 @@
     "Country": "US",
     "IP": "2620:5e:a000::",
     "PrefixLength": "44",
-    "Version": "ipv6"
-  },
-  {
-    "Country": "US",
-    "IP": "2620:5e:e000::",
-    "PrefixLength": "48",
     "Version": "ipv6"
   },
   {
