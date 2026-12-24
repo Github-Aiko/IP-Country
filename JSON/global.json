@@ -31315,6 +31315,12 @@
   },
   {
     "Country": "AR",
+    "IP": "2803:12b0::",
+    "PrefixLength": "32",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "AR",
     "IP": "2803:12e0::",
     "PrefixLength": "32",
     "Version": "ipv6"
@@ -210752,7 +210758,13 @@
   {
     "Country": "BR",
     "IP": "170.247.200.0",
-    "PrefixLength": "22",
+    "PrefixLength": "23",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "BR",
+    "IP": "170.247.202.0",
+    "PrefixLength": "23",
     "Version": "ipv4"
   },
   {
@@ -258722,6 +258734,12 @@
   {
     "Country": "BR",
     "IP": "2801:81:2b0::",
+    "PrefixLength": "48",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "BR",
+    "IP": "2801:81:2c0::",
     "PrefixLength": "48",
     "Version": "ipv6"
   },
@@ -309230,6 +309248,18 @@
   {
     "Country": "BR",
     "IP": "2804:9bbc::",
+    "PrefixLength": "32",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "BR",
+    "IP": "2804:9bc0::",
+    "PrefixLength": "32",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "BR",
+    "IP": "2804:9bc4::",
     "PrefixLength": "32",
     "Version": "ipv6"
   },
@@ -480620,6 +480650,12 @@
   {
     "Country": "CO",
     "IP": "2803:a190::",
+    "PrefixLength": "32",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "CO",
+    "IP": "2803:a2b0::",
     "PrefixLength": "32",
     "Version": "ipv6"
   },
@@ -1198495,6 +1198531,12 @@
   },
   {
     "Country": "PE",
+    "IP": "2803:22b0::",
+    "PrefixLength": "32",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "PE",
     "IP": "2803:2390::",
     "PrefixLength": "32",
     "Version": "ipv6"
@@ -1198826,6 +1198868,12 @@
   {
     "Country": "PE",
     "IP": "2803:61d0::",
+    "PrefixLength": "32",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "PE",
+    "IP": "2803:62b0::",
     "PrefixLength": "32",
     "Version": "ipv6"
   },
@@ -1199402,6 +1199450,12 @@
   {
     "Country": "PE",
     "IP": "2803:e0d0::",
+    "PrefixLength": "32",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "PE",
+    "IP": "2803:e2b0::",
     "PrefixLength": "32",
     "Version": "ipv6"
   },
