@@ -14725,12 +14725,6 @@
   },
   {
     "Country": "RU",
-    "IP": "84.38.0.0",
-    "PrefixLength": "24",
-    "Version": "ipv4"
-  },
-  {
-    "Country": "RU",
     "IP": "84.38.2.0",
     "PrefixLength": "24",
     "Version": "ipv4"
@@ -36200,7 +36194,13 @@
   {
     "Country": "RU",
     "IP": "147.138.228.0",
-    "PrefixLength": "22",
+    "PrefixLength": "23",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "RU",
+    "IP": "147.138.230.0",
+    "PrefixLength": "23",
     "Version": "ipv4"
   },
   {
@@ -36391,6 +36391,12 @@
   },
   {
     "Country": "RU",
+    "IP": "152.228.109.0",
+    "PrefixLength": "24",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "RU",
     "IP": "152.228.110.0",
     "PrefixLength": "23",
     "Version": "ipv4"
@@ -36488,6 +36494,12 @@
   {
     "Country": "RU",
     "IP": "153.80.163.0",
+    "PrefixLength": "24",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "RU",
+    "IP": "153.80.171.0",
     "PrefixLength": "24",
     "Version": "ipv4"
   },
@@ -36968,6 +36980,12 @@
   {
     "Country": "RU",
     "IP": "159.200.32.0",
+    "PrefixLength": "22",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "RU",
+    "IP": "159.200.36.0",
     "PrefixLength": "19",
     "Version": "ipv4"
   },

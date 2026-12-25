@@ -18405,7 +18405,6 @@ arin,US,23481,1,20020326,assigned
 arin,US,23482,1,20020326,assigned
 arin,US,23483,1,20020326,assigned
 arin,US,23484,1,20020327,assigned
-arin,US,23485,1,20080414,assigned
 arin,US,23486,1,20020327,assigned
 lacnic,EC,23487,1,20020327,allocated
 lacnic,CL,23488,1,20020327,allocated
@@ -18841,7 +18840,7 @@ apnic,IN,24185,1,20040727,allocated
 apnic,IN,24186,1,20051028,allocated
 apnic,TH,24187,1,20051028,allocated
 apnic,AU,24188,1,20051028,allocated
-apnic,NZ,24189,1,20051028,allocated
+apnic,US,24189,1,20051028,allocated
 apnic,TH,24190,1,20051101,allocated
 apnic,NZ,24192,1,20150929,allocated
 apnic,IN,24193,1,20040826,allocated
@@ -30687,6 +30686,7 @@ arin,CA,40224,1,20091201,assigned
 arin,US,40225,1,20180712,assigned
 arin,US,40226,1,20060821,assigned
 arin,US,40227,1,20120411,assigned
+arin,US,40228,1,20150626,assigned
 arin,US,40229,1,20060915,assigned
 arin,US,40230,1,20120525,assigned
 arin,US,40231,1,20060915,assigned
@@ -32090,7 +32090,6 @@ ripencc,RO,41852,1,20061102,allocated
 ripencc,RU,41853,1,20061102,allocated
 ripencc,RU,41854,1,20061102,allocated
 ripencc,RU,41855,1,20061102,allocated
-ripencc,IR,41856,1,20150224,allocated
 ripencc,RO,41858,1,20061103,allocated
 ripencc,RO,41859,1,20061103,allocated
 ripencc,PL,41860,1,20061103,allocated
@@ -33415,7 +33414,6 @@ ripencc,PL,43493,1,20070810,allocated
 ripencc,MK,43494,1,20070810,allocated
 ripencc,PL,43495,1,20070810,allocated
 ripencc,UA,43496,1,20070810,allocated
-ripencc,UA,43497,1,20070810,allocated
 ripencc,PL,43498,1,20070810,allocated
 ripencc,FI,43499,1,20070810,allocated
 ripencc,CZ,43500,1,20170217,allocated
@@ -39530,7 +39528,7 @@ ripencc,NL,50862,1,20100412,allocated
 ripencc,RU,50863,1,20100412,allocated
 ripencc,UA,50864,1,20100412,allocated
 ripencc,IL,50865,1,20100412,allocated
-ripencc,NL,50867,1,20201230,allocated
+ripencc,RU,50867,1,20201230,allocated
 ripencc,NL,50868,1,20221227,allocated
 ripencc,CH,50869,1,20200609,allocated
 ripencc,RU,50870,1,20100413,allocated
@@ -46081,7 +46079,6 @@ apnic,HK,58683,1,20120824,allocated
 apnic,BD,58684,1,20120824,allocated
 apnic,BD,58685,1,20120824,allocated
 apnic,AU,58686,1,20120824,allocated
-apnic,AU,58687,1,20120827,allocated
 apnic,BD,58688,1,20120828,allocated
 apnic,BD,58689,1,20120828,allocated
 apnic,TH,58690,1,20120828,allocated
@@ -52511,7 +52508,6 @@ apnic,HK,134664,1,20150908,allocated
 apnic,HK,134665,1,20150908,allocated
 apnic,HK,134666,1,20180827,allocated
 apnic,SG,134667,1,20150909,allocated
-apnic,AU,134668,1,20150909,allocated
 apnic,BD,134669,1,20150909,allocated
 apnic,BD,134670,1,20221113,allocated
 apnic,CN,134671,1,20150909,allocated
@@ -53687,7 +53683,6 @@ apnic,HK,136742,1,20210706,allocated
 apnic,HK,136743,1,20170613,allocated
 apnic,HK,136744,1,20190628,allocated
 apnic,AU,136745,1,20240916,allocated
-apnic,HK,136746,1,20190904,allocated
 apnic,KR,136747,1,20170614,allocated
 apnic,LA,136748,1,20170614,allocated
 apnic,MY,136749,1,20170614,allocated
@@ -53832,7 +53827,6 @@ apnic,MY,136962,1,20241120,allocated
 apnic,PH,136963,1,20170908,allocated
 apnic,NZ,136964,1,20220310,allocated
 apnic,NZ,136965,1,20170911,allocated
-apnic,AU,136966,1,20170911,allocated
 apnic,KH,136967,1,20170911,allocated
 apnic,SG,136968,1,20170911,allocated
 apnic,PK,136969,1,20170912,allocated
@@ -60182,6 +60176,11 @@ apnic,IN,155224,1,20261223,allocated
 apnic,ID,155225,1,20261223,allocated
 apnic,PH,155226,1,20261223,allocated
 apnic,NP,155227,1,20261223,allocated
+apnic,NP,155228,1,20261223,allocated
+apnic,AU,155229,1,20261223,allocated
+apnic,,155231,1,20261224,allocated
+apnic,VN,155233,2,20261224,allocated
+apnic,AU,155235,1,20261224,allocated
 ripencc,DE,196608,1,20070102,allocated
 ripencc,DE,196609,1,20070105,allocated
 ripencc,DE,196610,1,20070112,allocated
@@ -60230,7 +60229,7 @@ ripencc,CZ,196684,1,20091207,allocated
 ripencc,RU,196685,1,20090806,allocated
 ripencc,RU,196686,1,20090226,allocated
 ripencc,FR,196689,1,20090302,allocated
-ripencc,RU,196691,1,20090305,allocated
+ripencc,KZ,196691,1,20090305,allocated
 ripencc,DE,196694,1,20100401,allocated
 ripencc,RU,196695,1,20090810,allocated
 ripencc,RU,196698,1,20090309,allocated
@@ -69768,7 +69767,6 @@ ripencc,IT,206864,1,20161019,allocated
 ripencc,FR,206865,1,20161019,allocated
 ripencc,ES,206866,1,20161019,allocated
 ripencc,IT,206867,1,20161019,allocated
-ripencc,IT,206868,1,20161019,allocated
 ripencc,FR,206869,1,20250613,allocated
 ripencc,GB,206870,1,20200317,allocated
 ripencc,RU,206871,1,20161018,allocated
@@ -78137,7 +78135,6 @@ ripencc,HK,216101,1,20231024,allocated
 ripencc,US,216102,1,20250901,allocated
 ripencc,RU,216103,1,20231024,allocated
 ripencc,GB,216104,1,20250908,allocated
-ripencc,AT,216105,1,20231024,allocated
 ripencc,CH,216106,1,20231024,allocated
 ripencc,NL,216107,1,20231024,allocated
 ripencc,IT,216108,1,20231024,allocated
@@ -78465,6 +78462,21 @@ ripencc,SY,216472,1,20250909,allocated
 ripencc,KZ,216473,1,20250710,allocated
 ripencc,DE,216474,1,20230814,allocated
 ripencc,US,216475,1,20230814,allocated
+ripencc,CN,217694,1,20261224,allocated
+ripencc,IT,217695,1,20261224,allocated
+ripencc,RU,217696,1,20261224,allocated
+ripencc,FR,217697,1,20261224,allocated
+ripencc,AL,217698,1,20261224,allocated
+ripencc,GB,217699,1,20261224,allocated
+ripencc,NO,217700,1,20261224,allocated
+ripencc,GB,217701,1,20261224,allocated
+ripencc,FR,217702,1,20261224,allocated
+ripencc,GE,217703,1,20261224,allocated
+ripencc,AZ,217704,1,20261224,allocated
+ripencc,HK,217705,1,20261224,allocated
+ripencc,RU,217706,1,20261224,allocated
+ripencc,NL,217707,1,20261224,allocated
+ripencc,HK,217708,1,20261224,allocated
 ripencc,PA,217709,1,20261223,allocated
 ripencc,US,217710,1,20261223,allocated
 ripencc,DE,217711,1,20261223,allocated
@@ -101165,3 +101177,15 @@ arin,US,403371,1,20261221,assigned
 arin,US,403372,1,20261221,assigned
 arin,US,403373,1,20261222,assigned
 arin,US,403374,1,20261222,assigned
+arin,US,403375,1,20261223,assigned
+arin,US,403376,1,20261223,assigned
+arin,CA,403377,1,20261223,assigned
+arin,US,403378,1,20261223,assigned
+arin,US,403379,1,20261223,assigned
+arin,US,403380,1,20261223,assigned
+arin,US,403381,1,20261223,assigned
+arin,US,403382,1,20261223,assigned
+arin,US,403383,1,20261223,assigned
+arin,US,403384,1,20261223,assigned
+arin,US,403385,1,20261223,assigned
+arin,US,403386,1,20261223,assigned
