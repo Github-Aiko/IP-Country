@@ -1081249,6 +1081249,12 @@
   },
   {
     "Country": "LY",
+    "IP": "102.200.76.0",
+    "PrefixLength": "22",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "LY",
     "IP": "102.201.0.0",
     "PrefixLength": "22",
     "Version": "ipv4"
@@ -1081676,6 +1081682,12 @@
   {
     "Country": "LY",
     "IP": "2c0f:54c0::",
+    "PrefixLength": "32",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "LY",
+    "IP": "2c0f:6120::",
     "PrefixLength": "32",
     "Version": "ipv6"
   },
@@ -1479181,6 +1479193,12 @@
   },
   {
     "Country": "UG",
+    "IP": "102.200.80.0",
+    "PrefixLength": "22",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "UG",
     "IP": "102.200.127.0",
     "PrefixLength": "24",
     "Version": "ipv4"
@@ -1479800,6 +1479818,12 @@
   {
     "Country": "UG",
     "IP": "2c0f:1dc0::",
+    "PrefixLength": "32",
+    "Version": "ipv6"
+  },
+  {
+    "Country": "UG",
+    "IP": "2c0f:2120::",
     "PrefixLength": "32",
     "Version": "ipv6"
   },
