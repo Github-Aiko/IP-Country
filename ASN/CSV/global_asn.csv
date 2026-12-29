@@ -38248,7 +38248,7 @@ ripencc,RU,49414,1,20090604,allocated
 ripencc,GB,49415,1,20090604,allocated
 ripencc,IE,49416,1,20090604,allocated
 ripencc,DK,49417,1,20090604,allocated
-ripencc,GB,49418,1,20231229,allocated
+ripencc,AM,49418,1,20231229,allocated
 ripencc,SE,49419,1,20090604,allocated
 ripencc,PL,49420,1,20090604,allocated
 ripencc,BG,49421,1,20090604,allocated
@@ -45617,7 +45617,6 @@ ripencc,RU,58041,1,20120405,allocated
 ripencc,RU,58042,1,20120405,allocated
 ripencc,RO,58043,1,20120405,allocated
 ripencc,SK,58044,1,20120405,allocated
-ripencc,RU,58045,1,20120410,allocated
 ripencc,SI,58046,1,20120410,allocated
 ripencc,RU,58048,1,20120410,allocated
 ripencc,LU,58049,1,20200323,allocated
@@ -60179,9 +60178,12 @@ apnic,PH,155226,1,20261223,allocated
 apnic,NP,155227,1,20261223,allocated
 apnic,NP,155228,1,20261223,allocated
 apnic,AU,155229,1,20261223,allocated
+apnic,ID,155230,1,20261228,allocated
 apnic,,155231,1,20261224,allocated
+apnic,ID,155232,1,20261228,allocated
 apnic,VN,155233,2,20261224,allocated
 apnic,AU,155235,1,20261224,allocated
+apnic,BD,155236,1,20261228,allocated
 ripencc,DE,196608,1,20070102,allocated
 ripencc,DE,196609,1,20070105,allocated
 ripencc,DE,196610,1,20070112,allocated
@@ -61436,7 +61438,6 @@ ripencc,SE,198093,1,20110928,allocated
 ripencc,PL,198094,1,20110928,allocated
 ripencc,LU,198095,1,20110928,allocated
 ripencc,ES,198096,1,20110928,allocated
-ripencc,LU,198097,1,20110929,allocated
 ripencc,PL,198098,1,20110929,allocated
 ripencc,RO,198099,1,20110929,allocated
 ripencc,CZ,198101,1,20120207,allocated
@@ -70218,7 +70219,6 @@ ripencc,CN,207338,1,20200224,allocated
 ripencc,RU,207340,1,20200221,allocated
 ripencc,IT,207342,1,20250605,allocated
 ripencc,HK,207343,1,20260129,allocated
-ripencc,TW,207344,1,20250605,allocated
 ripencc,FR,207345,1,20250605,allocated
 ripencc,NO,207346,1,20200221,allocated
 ripencc,RU,207347,1,20220315,allocated
@@ -70257,7 +70257,6 @@ ripencc,IE,207382,1,20260102,allocated
 ripencc,KZ,207383,1,20250604,allocated
 ripencc,RU,207384,1,20220315,allocated
 ripencc,AL,207385,1,20200213,allocated
-ripencc,TR,207386,1,20200213,allocated
 ripencc,RU,207387,1,20200212,allocated
 ripencc,NL,207388,1,20200212,allocated
 ripencc,TW,207389,1,20250604,allocated
@@ -71631,7 +71630,6 @@ ripencc,SK,208882,1,20190517,allocated
 ripencc,GE,208883,1,20190517,allocated
 arin,US,208884,1,20260713,assigned
 ripencc,TJ,208885,1,20250704,allocated
-ripencc,GB,208886,1,20250508,allocated
 ripencc,DE,208887,1,20190516,allocated
 ripencc,ES,208888,1,20190516,allocated
 ripencc,DE,208889,1,20251217,allocated
@@ -75005,7 +75003,6 @@ ripencc,JO,212507,1,20201014,allocated
 ripencc,IT,212508,1,20201014,allocated
 ripencc,DE,212509,1,20220712,allocated
 ripencc,FR,212510,1,20201014,allocated
-ripencc,GB,212512,1,20250423,allocated
 ripencc,TR,212513,1,20250331,allocated
 ripencc,NO,212514,1,20230619,allocated
 ripencc,SE,212515,1,20201013,allocated
@@ -76968,7 +76965,7 @@ ripencc,TR,214755,1,20240606,allocated
 ripencc,CH,214756,1,20240606,allocated
 ripencc,CZ,214757,1,20240606,allocated
 ripencc,NL,214758,1,20240605,allocated
-ripencc,CN,214759,1,20240605,allocated
+ripencc,EE,214759,1,20240605,allocated
 ripencc,HK,214760,1,20240605,allocated
 ripencc,NO,214761,1,20240605,allocated
 ripencc,PL,214762,1,20240605,allocated
@@ -77877,7 +77874,6 @@ ripencc,RU,215809,1,20250903,allocated
 ripencc,RU,215810,1,20250617,allocated
 ripencc,RU,215811,1,20251022,allocated
 ripencc,TR,215812,1,20231221,allocated
-ripencc,FR,215813,1,20231221,allocated
 ripencc,TJ,215814,1,20231221,allocated
 ripencc,AT,215815,1,20231221,allocated
 ripencc,CH,215816,1,20231221,allocated
@@ -78463,6 +78459,27 @@ ripencc,SY,216472,1,20250909,allocated
 ripencc,KZ,216473,1,20250710,allocated
 ripencc,DE,216474,1,20230814,allocated
 ripencc,US,216475,1,20230814,allocated
+ripencc,KZ,217673,1,20261228,allocated
+ripencc,TR,217674,1,20261228,allocated
+ripencc,KZ,217675,1,20261228,allocated
+ripencc,RU,217676,1,20261228,allocated
+ripencc,DE,217677,1,20261228,allocated
+ripencc,SE,217678,1,20261228,allocated
+ripencc,CN,217679,1,20261228,allocated
+ripencc,RU,217680,1,20261228,allocated
+ripencc,RU,217681,1,20261228,allocated
+ripencc,RU,217682,1,20261228,allocated
+ripencc,RU,217683,1,20261228,allocated
+ripencc,SC,217684,1,20261228,allocated
+ripencc,RU,217685,1,20261228,allocated
+ripencc,TR,217686,1,20261228,allocated
+ripencc,RU,217687,1,20261228,allocated
+ripencc,CN,217688,1,20261228,allocated
+ripencc,GB,217689,1,20261228,allocated
+ripencc,GB,217690,1,20261228,allocated
+ripencc,IR,217691,1,20261228,allocated
+ripencc,IS,217692,1,20261228,allocated
+ripencc,BR,217693,1,20261228,allocated
 ripencc,CN,217694,1,20261224,allocated
 ripencc,IT,217695,1,20261224,allocated
 ripencc,RU,217696,1,20261224,allocated
@@ -79762,7 +79779,6 @@ ripencc,IN,219004,1,20260810,allocated
 ripencc,TR,219006,1,20260810,allocated
 ripencc,SY,219007,1,20260810,allocated
 ripencc,BR,219008,1,20260810,allocated
-ripencc,LT,219009,1,20260810,allocated
 ripencc,GE,219010,1,20260810,allocated
 ripencc,IT,219011,1,20260810,allocated
 ripencc,DE,219012,1,20260810,allocated
@@ -80090,6 +80106,7 @@ ripencc,IL,219346,1,20260626,allocated
 ripencc,BR,219347,1,20260625,allocated
 ripencc,DE,219348,1,20260625,allocated
 ripencc,TR,219349,1,20260625,allocated
+ripencc,RU,219350,1,20261228,allocated
 ripencc,KR,219351,1,20260625,allocated
 ripencc,JP,219352,1,20260625,allocated
 ripencc,KZ,219353,1,20260624,allocated
@@ -90403,7 +90420,6 @@ lacnic,EC,273921,1,20240904,allocated
 lacnic,AR,273922,1,20240905,allocated
 lacnic,EC,273923,1,20240906,allocated
 lacnic,DO,273924,1,20240909,allocated
-lacnic,DO,273925,1,20240910,allocated
 lacnic,CO,273926,1,20240910,allocated
 lacnic,DO,273927,1,20240912,allocated
 lacnic,AR,273928,1,20240912,allocated
@@ -91600,6 +91616,7 @@ lacnic,AR,275153,1,20261223,allocated
 lacnic,AR,275154,1,20261223,allocated
 lacnic,DO,275155,1,20261223,allocated
 lacnic,DO,275156,1,20261223,allocated
+lacnic,AR,275157,1,20261228,allocated
 lacnic,BR,275293,1,20260902,allocated
 lacnic,BR,275294,1,20260902,allocated
 lacnic,BR,275295,1,20260902,allocated
@@ -91670,6 +91687,7 @@ lacnic,BR,275359,1,20261221,allocated
 lacnic,BR,275360,1,20261223,allocated
 lacnic,BR,275361,1,20261223,allocated
 lacnic,BR,275362,1,20261223,allocated
+lacnic,BR,275363,1,20261228,allocated
 lacnic,MX,275549,1,20261016,allocated
 lacnic,MX,275550,1,20261023,allocated
 lacnic,MX,275552,1,20261023,allocated
@@ -99513,7 +99531,7 @@ arin,US,401651,1,20250410,assigned
 arin,US,401652,1,20250411,assigned
 arin,US,401653,1,20250411,assigned
 arin,US,401654,1,20250411,assigned
-arin,JP,401655,1,20250411,assigned
+arin,US,401655,1,20250411,assigned
 arin,US,401656,1,20250411,assigned
 arin,US,401657,1,20250411,assigned
 arin,US,401659,1,20250414,assigned
