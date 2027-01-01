@@ -1304,6 +1304,12 @@
   {
     "Country": "DE",
     "IP": "13.140.128.0",
+    "PrefixLength": "17",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "DE",
+    "IP": "13.140.197.0",
     "PrefixLength": "15",
     "Version": "ipv4"
   },
@@ -24481,12 +24487,6 @@
   },
   {
     "Country": "DE",
-    "IP": "151.218.0.0",
-    "PrefixLength": "16",
-    "Version": "ipv4"
-  },
-  {
-    "Country": "DE",
     "IP": "151.237.248.0",
     "PrefixLength": "21",
     "Version": "ipv4"
@@ -29540,12 +29540,6 @@
   {
     "Country": "DE",
     "IP": "185.57.24.0",
-    "PrefixLength": "24",
-    "Version": "ipv4"
-  },
-  {
-    "Country": "DE",
-    "IP": "185.57.27.0",
     "PrefixLength": "24",
     "Version": "ipv4"
   },
@@ -37317,6 +37311,12 @@
     "Country": "DE",
     "IP": "185.236.112.0",
     "PrefixLength": "22",
+    "Version": "ipv4"
+  },
+  {
+    "Country": "DE",
+    "IP": "185.236.128.0",
+    "PrefixLength": "24",
     "Version": "ipv4"
   },
   {
@@ -49160,12 +49160,6 @@
   {
     "Country": "DE",
     "IP": "193.163.191.0",
-    "PrefixLength": "24",
-    "Version": "ipv4"
-  },
-  {
-    "Country": "DE",
-    "IP": "193.163.198.0",
     "PrefixLength": "24",
     "Version": "ipv4"
   },

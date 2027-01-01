@@ -44814,7 +44814,7 @@ ripencc,GB,57155,1,20210506,allocated
 ripencc,FR,57157,1,20201105,allocated
 ripencc,CZ,57158,1,20110809,allocated
 ripencc,AT,57159,1,20110809,allocated
-ripencc,UA,57160,1,20110809,allocated
+ripencc,RU,57160,1,20110809,allocated
 ripencc,GB,57161,1,20180808,allocated
 ripencc,AM,57162,1,20110809,allocated
 ripencc,AE,57163,1,20110810,allocated
@@ -55036,7 +55036,6 @@ apnic,PH,139040,1,20190507,allocated
 apnic,BD,139041,1,20190507,allocated
 apnic,BD,139042,1,20190507,allocated
 apnic,PK,139043,1,20190507,allocated
-apnic,AU,139045,1,20190508,allocated
 apnic,NZ,139046,1,20190508,allocated
 apnic,AU,139047,1,20190509,allocated
 apnic,AU,139048,1,20190509,allocated
@@ -56077,7 +56076,6 @@ apnic,BD,141003,1,20200813,allocated
 apnic,IN,141004,1,20200814,allocated
 apnic,CN,141005,1,20230215,allocated
 apnic,CN,141006,1,20200817,allocated
-apnic,NZ,141007,1,20241008,allocated
 apnic,PK,141008,1,20200817,allocated
 apnic,HK,141009,1,20231116,allocated
 apnic,BD,141010,1,20200818,allocated
@@ -57027,7 +57025,6 @@ apnic,CN,148969,1,20211021,allocated
 apnic,AU,148970,1,20211021,allocated
 apnic,GB,148971,1,20211021,allocated
 apnic,CN,148972,1,20211022,allocated
-apnic,SG,148973,1,20211022,allocated
 apnic,BD,148974,1,20211023,allocated
 apnic,BD,148975,1,20211024,allocated
 apnic,AU,148976,1,20211025,allocated
@@ -58375,7 +58372,6 @@ apnic,BD,152473,1,20240210,allocated
 apnic,BD,152474,1,20240211,allocated
 apnic,SG,152475,1,20240213,allocated
 apnic,BD,152476,1,20240213,allocated
-apnic,PG,152477,1,20240213,allocated
 apnic,IN,152478,1,20260625,allocated
 apnic,BD,152479,1,20240214,allocated
 apnic,BT,152480,1,20260323,allocated
@@ -60106,7 +60102,7 @@ apnic,ID,155168,2,20261207,allocated
 apnic,NP,155170,1,20261208,allocated
 apnic,MM,155171,1,20261207,allocated
 apnic,BD,155172,1,20261207,allocated
-apnic,CN,155173,1,20261208,allocated
+apnic,HK,155173,1,20261208,allocated
 apnic,ID,155174,2,20261208,allocated
 apnic,IN,155176,1,20261208,allocated
 apnic,ID,155177,4,20261208,allocated
@@ -60151,7 +60147,7 @@ apnic,NP,155227,1,20261223,allocated
 apnic,NP,155228,1,20261223,allocated
 apnic,AU,155229,1,20261223,allocated
 apnic,ID,155230,1,20261228,allocated
-apnic,,155231,1,20261224,allocated
+apnic,HK,155231,1,20261231,allocated
 apnic,ID,155232,1,20261228,allocated
 apnic,VN,155233,2,20261224,allocated
 apnic,AU,155235,1,20261224,allocated
@@ -60159,9 +60155,11 @@ apnic,BD,155236,1,20261228,allocated
 apnic,IN,155237,1,20261229,allocated
 apnic,IN,155238,1,20261229,allocated
 apnic,ID,155239,1,20261230,allocated
+apnic,ID,155240,1,20261231,allocated
 apnic,BD,155241,1,20261230,allocated
 apnic,BD,155242,1,20261230,allocated
 apnic,NP,155243,1,20261230,allocated
+apnic,ID,155244,1,20261231,allocated
 ripencc,DE,196608,1,20070102,allocated
 ripencc,DE,196609,1,20070105,allocated
 ripencc,DE,196610,1,20070112,allocated
@@ -66916,7 +66914,6 @@ ripencc,US,203898,1,20151008,allocated
 ripencc,CN,203899,1,20220713,allocated
 ripencc,IR,203900,1,20220721,allocated
 ripencc,FR,203901,1,20151007,allocated
-ripencc,GB,203902,1,20160411,allocated
 ripencc,CH,203903,1,20251111,allocated
 ripencc,IQ,203904,1,20151006,allocated
 ripencc,KE,203905,1,20260420,allocated
@@ -71048,7 +71045,6 @@ ripencc,MD,208299,1,20190902,allocated
 ripencc,RU,208300,1,20190830,allocated
 ripencc,DE,208301,1,20250516,allocated
 ripencc,RU,208303,1,20200302,allocated
-ripencc,HK,208304,1,20190830,allocated
 ripencc,CH,208305,1,20190830,allocated
 ripencc,IQ,208306,1,20190829,allocated
 ripencc,GB,208307,1,20190829,allocated
@@ -71304,7 +71300,6 @@ ripencc,ES,208572,1,20190711,allocated
 ripencc,RU,208573,1,20190711,allocated
 ripencc,FR,208574,1,20190711,allocated
 ripencc,CH,208575,1,20190711,allocated
-ripencc,GB,208576,1,20190710,allocated
 ripencc,RU,208577,1,20250918,allocated
 ripencc,IT,208578,1,20190710,allocated
 ripencc,BG,208579,1,20190710,allocated
@@ -73255,7 +73250,6 @@ ripencc,NL,210654,1,20211011,allocated
 ripencc,US,210655,1,20260526,allocated
 ripencc,RU,210656,1,20211011,allocated
 ripencc,IT,210657,1,20211011,allocated
-ripencc,TR,210658,1,20211011,allocated
 ripencc,US,210659,1,20211011,allocated
 ripencc,US,210660,1,20211011,allocated
 ripencc,EE,210661,1,20250411,allocated
@@ -77064,7 +77058,6 @@ ripencc,PS,214920,1,20240513,allocated
 ripencc,CN,214921,1,20240513,allocated
 ripencc,IR,214922,1,20240513,allocated
 ripencc,IR,214923,1,20240513,allocated
-ripencc,ME,214926,1,20240510,allocated
 ripencc,GB,214927,1,20240510,allocated
 ripencc,DE,214928,1,20240510,allocated
 ripencc,AT,214929,1,20250731,allocated
@@ -77907,7 +77900,6 @@ ripencc,CH,215891,1,20231205,allocated
 ripencc,IR,215892,1,20231205,allocated
 ripencc,ES,215894,1,20231205,allocated
 ripencc,RU,215895,1,20231205,allocated
-ripencc,ME,215896,1,20231205,allocated
 ripencc,RU,215897,1,20231205,allocated
 ripencc,TR,215898,1,20250922,allocated
 ripencc,LT,215899,1,20231205,allocated
@@ -78420,6 +78412,13 @@ ripencc,SY,216472,1,20250909,allocated
 ripencc,KZ,216473,1,20250710,allocated
 ripencc,DE,216474,1,20230814,allocated
 ripencc,US,216475,1,20230814,allocated
+ripencc,GB,217655,1,20261231,allocated
+ripencc,HU,217656,1,20261231,allocated
+ripencc,YE,217657,1,20261231,allocated
+ripencc,DK,217658,1,20261231,allocated
+ripencc,DE,217659,1,20261231,allocated
+ripencc,TH,217660,1,20261231,allocated
+ripencc,RU,217661,1,20261231,allocated
 ripencc,DE,217662,1,20261230,allocated
 ripencc,DE,217663,1,20261230,allocated
 ripencc,US,217664,1,20261230,allocated
@@ -78549,7 +78548,6 @@ ripencc,HK,217787,1,20261216,allocated
 ripencc,PL,217788,1,20261216,allocated
 ripencc,DE,217789,1,20261216,allocated
 ripencc,DE,217790,1,20261216,allocated
-ripencc,FI,217791,1,20261216,allocated
 ripencc,NL,217792,1,20261216,allocated
 ripencc,RU,217793,1,20261215,allocated
 ripencc,AE,217794,1,20261215,allocated
@@ -101194,3 +101192,6 @@ arin,US,403391,1,20261229,assigned
 arin,US,403392,1,20261229,assigned
 arin,US,403393,1,20261229,assigned
 arin,US,403394,1,20261229,assigned
+arin,US,403395,1,20261230,assigned
+arin,US,403396,1,20261230,assigned
+arin,US,403397,1,20261230,assigned
